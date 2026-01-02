@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 外圈 - 代表流通网络 -->
+  <circle cx="100" cy="100" r="85" fill="none" stroke="url(#grad1)" stroke-width="3" opacity="0.3"/>
+  <circle cx="100" cy="100" r="75" fill="none" stroke="url(#grad1)" stroke-width="2" opacity="0.2"/>
+  
+  <!-- 中心圆形背景 -->
+  <circle cx="100" cy="100" r="65" fill="url(#grad1)" opacity="0.1"/>
+  
+  <!-- 简化的汽车轮廓 - 代表自动驾驶 -->
+  <path d="M 60 110 L 70 90 L 85 90 L 95 75 L 105 75 L 115 90 L 130 90 L 140 110 Z" 
+        fill="url(#grad1)" opacity="0.9"/>
+  
+  <!-- 车窗 -->
+  <path d="M 87 90 L 95 78 L 105 78 L 113 90 Z" 
+        fill="#ffffff" opacity="0.3"/>
+  
+  <!-- 车轮 -->
+  <circle cx="75" cy="110" r="8" fill="url(#grad2)"/>
+  <circle cx="125" cy="110" r="8" fill="url(#grad2)"/>
+  <circle cx="75" cy="110" r="4" fill="#1e293b"/>
+  <circle cx="125" cy="110" r="4" fill="#1e293b"/>
+  
+  <!-- 数字资产流动符号 - 数据流 -->
+  <!-- 左侧流动线 -->
+  <path d="M 30 85 Q 45 80 55 85" 
+        fill="none" stroke="url(#grad2)" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="30" cy="85" r="4" fill="url(#grad2)" opacity="0.9"/>
+  
+  <!-- 右侧流动线 -->
+  <path d="M 145 85 Q 155 80 170 85" 
+        fill="none" stroke="url(#grad2)" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="170" cy="85" r="4" fill="url(#grad2)" opacity="0.9"/>
+  
+  <!-- 顶部流动线 -->
+  <path d="M 85 40 Q 90 50 100 52" 
+        fill="none" stroke="url(#grad2)" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="85" cy="40" r="3" fill="url(#grad2)" opacity="0.9"/>
+  
+  <!-- 底部数字符号 -->
+  <path d="M 80 130 L 85 135 L 80 140" 
+        fill="none" stroke="url(#grad2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M 90 130 L 95 135 L 90 140" 
+        fill="none" stroke="url(#grad2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M 110 130 L 105 135 L 110 140" 
+        fill="none" stroke="url(#grad2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <path d="M 120 130 L 115 135 L 120 140" 
+        fill="none" stroke="url(#grad2)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  
+  <!-- 自动驾驶信号波 -->
+  <path d="M 100 60 Q 92 65 95 70" 
+        fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M 100 60 Q 108 65 105 70" 
+        fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  
+  <!-- 连接节点 -->
+  <circle cx="45" cy="100" r="3" fill="#3b82f6" opacity="0.7"/>
+  <circle cx="155" cy="100" r="3" fill="#3b82f6" opacity="0.7"/>
+  <circle cx="100" cy="50" r="3" fill="#3b82f6" opacity="0.7"/>
+  <circle cx="100" cy="145" r="3" fill="#3b82f6" opacity="0.7"/>
+</svg>
